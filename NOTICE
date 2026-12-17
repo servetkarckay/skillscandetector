@@ -1,0 +1,6 @@
+SkillScanDetector
+
+An independent Rust implementation for OpenCode, written from scratch.
+
+Third-party Rust crates keep their own licenses; see Cargo.lock and the
+crate metadata in the offline registry.
